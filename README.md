@@ -1,6 +1,6 @@
 # AH Gesture Controller
 
-**Control your Linux desktop with hand gestures and your voice, running 100% locally.**
+**Control your Linux desktop with hand gestures and your voice, running 100% locally. (made with claude)**
 
 A webcam watches your hands and turns gestures into actions: skip songs, pause music, mute your microphone or switch
 workspaces. An optional voice assistant ("Hey Jarvis") understands free-form German voice commands, all without
